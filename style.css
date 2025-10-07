@@ -1,0 +1,39 @@
+.project-card
+{
+    height: 400px;
+    width: 300px;
+    border: 1px solid black;
+    box-shadow: 15px 21px 24px 2px rgba(0,0,0,0.78);
+-webkit-box-shadow: 15px 21px 24px 2px rgba(0,0,0,0.78);
+-moz-box-shadow: 15px 21px 24px 2px rgba(0,0,0,0.78);
+display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  padding: 20px;
+  border: none;
+ 
+}
+.project-button
+{
+    color: darkorchid;
+background-color: aqua;
+ 
+}
+.project-button:hover{
+   transform: scale(1.2);
+   transform: translateY(-10px);
+}
+.body{
+  display: grid;
+   
+}
+.flex-container{
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-content: center;
+}
+div.project-card:hover{
+  transform: scale(1.2);
+   transform: translateY(-10px);
+}
